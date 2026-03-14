@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalkulator Pembagian</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+       <nav>
+        <a href="tambah.html">Penjumlahan</a>
+        <a href="kurang.html">Pengurangan</a>
+        <a href="kali.html">Perkalian</a>
+        <a href="bagi.html">Pembagian</a>
+        <a href="modulus.html">Modulus</a>
+    </nav>
+
+    <div class="container">
+        <h1>Kalkulator Pembagian</h1>
+
+        <input type="number" id="a" placeholder="Masukan angka pertama">
+        <input type="number" id="b" placeholder="Masukan angka kedua">
+
+        <br><br>
+        <button onclick="
+        let x = Number(document.getElementById('a').value);
+        let y = Number(document.getElementById('b').value);
+        let hasil = x / y;
+        document.getElementById('hasil').innerText = 'Hasil: ' + hasil;
+        ">
+        Hitung
+        </button>
+
+        <h3><Hasil: span id="hasil"></span></h3>
+    </div>
+        
+
+</body>
+</html>
